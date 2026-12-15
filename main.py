@@ -6,6 +6,7 @@ ENTRY = 'Odd Sock Amnesty Day: wear your mismatched socks on purpose today and t
 
 
 def main() -> None:
+    assert 1 <= len(ENTRY) <= 140, "entry must fit the one-line cap"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(ENTRY + "\n")
